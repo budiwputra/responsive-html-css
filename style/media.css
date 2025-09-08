@@ -2,7 +2,7 @@
 
 
 body {
-  background-color:gray;
+  background-color:#fefcef;
 }
 
 .header-page {
@@ -32,6 +32,7 @@ body {
 
 .header-profile-menu {
   visibility: hidden;
+  display: none;
 }
 
 .wrapper {
@@ -114,7 +115,6 @@ body {
 }
 
 nav {
-  border: 1px solid white;
   color: #333333AD;
 }
 
@@ -206,25 +206,126 @@ main {
 
 .closing-action button {
   position: absolute;
-  right: 0;
+  right: 8px;
+  top: 50%;                
+  transform: translateY(-50%);
   font-family: DM Sans;
   font-weight: 700;
   color: white;
   background-color: #FFBD3A;
-  border: none;
+  border: 2px solid #FFBD3A;
   border-radius: 10px;
   padding: 10px 26px;
 
 }
 
-footer {
-  border: 1px solid white;
+/* batas */
+
+.footer-page {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 60px 120px 60px 120px;
+  gap: 20px;
+
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 30% 30% 40%;
+}
+
+.text-bold {
+  font-weight:700;
+  font-size: 18px;
+  font-family: DM Sans;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+
+.text-regular {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  font-family: DM Sans;
+}
+
+.footer-detail {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+
+}
+
+.footer-detail img {
+  width: 204px;
+  display: block;
+  margin-bottom: 4px;
+
+}
+.footer-menu {
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.footer-menu-responsive {
+  visibility: hidden;
+  display: none;
+}
+
+.footer-menu ul {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-menu li {
+  list-style-type: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  font-family: DM Sans;
+  color: #333333AD;
+}
+
+.footer-menu ul li:first-child {
+  color: black;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.divider {
+  border: 1px solid #3A35411F;
+  margin-top: 32px;
+  width: 100%;
+}
+
+.footer-copyright {
+  color: #333333AD;
+  padding: 7px 0px 7px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 35px;
 }
 
 @media (max-width : 640px) {
-body {
-    background-color: darkslateblue;
-  }
+
 .header-page {
   padding: 16px 24px;
 }
@@ -239,6 +340,7 @@ body {
 
 .header-profile-menu {
   visibility: visible;
+  display: inline;
 }
 
 .wrapper {
@@ -253,12 +355,18 @@ body {
 
 }
 
+.hero-content p {
+  font-weight: 400;
+
+}
+
 .heading-bold {
   font-size: 24px;
 }
+
 .text-medium {
   font-size: 14px;
-  font-weight: 400;
+  font-weight: 500;
 
 }
 
@@ -312,9 +420,97 @@ body {
 
 .closing-action button {
   position: unset;
-  border: none;
+  top: 0;
+  transform: none;
 }
 
+.footer-page {
+
+  padding: 20px;
+  gap: 16px;
+
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap:6px;
+}
+
+.text-bold {
+  font-size: 14px;
+}
+
+.text-regular {
+  font-size: 14px;
+
+}
+
+.footer-detail {
+  gap: 8px;
+
+}
+
+.footer-detail img {
+  width: 170px;
+  margin-bottom: 0px;
+
+}
+
+.footer-menu {
+  visibility: hidden;
+  display: none;
+}
+
+.footer-menu-responsive {
+  visibility:visible;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-menu-responsive p {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: #222325;
+  font-family: DM Sans;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.divider {
+  border: 1px solid #3A35411F;
+  margin-top: 0px;
+  width: 100%;
+}
+
+.footer-copyright {
+  color: #333333AD;
+  padding: 0px;
+  display: flex;
+  flex-direction:column-reverse;
+  align-items:flex-start;
+  gap: 12px;
+}
+
+.footer-copyright p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.footer-social {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+
+.footer-social img {
+  width: 35px;
+}
 
 
 
