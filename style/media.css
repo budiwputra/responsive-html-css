@@ -12,6 +12,7 @@ body {
   align-items: center;
   padding: 12px 120px;
   background-color: #FFFFFF;
+  border-bottom: 1px solid #3A35411F;
 
 }
 
@@ -40,6 +41,22 @@ body {
   display: flex;
   flex-direction: column;
   gap: 64px;
+}
+
+.hero-overlay {
+  background-image: url(../assets/hero.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+}
+
+.closing-overlay {
+  background-image: url(../assets/closing.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
 }
 
 .hero {
@@ -98,6 +115,8 @@ body {
 
 }
 
+
+
 .content {
   display: flex;
   flex-direction: column;
@@ -116,10 +135,16 @@ body {
 
 nav {
   color: #333333AD;
+
 }
 
 nav ul {
   list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
 }
 
 nav li {
@@ -227,6 +252,7 @@ main {
   flex-direction: column;
   padding: 60px 120px 60px 120px;
   gap: 20px;
+  border-top: 1px solid #3A35411F;
 
 }
 
