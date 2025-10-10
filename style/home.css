@@ -24,10 +24,12 @@ body {
   justify-content: center;
   align-items: center;
   color: #333333AD;
+  gap: 20px;
 }
 
+
 .header-profile-avatar {
-  margin-left: 32px;
+  margin-left: 12px;
 }
 
 .header-profile-menu {
@@ -79,20 +81,7 @@ body {
 
 }
 
-.heading-bold {
-  font-size: 48px;
-  font-weight: 700;
-  line-height: 110%;
-  font-family: Poppins;
-}
 
-.text-medium {
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 140%;
-  letter-spacing: 0.2px;
-  font-family: DM Sans;
-}
 
 .primary-button {
   background-color:#3ECF4C ;
@@ -106,13 +95,7 @@ body {
   border: none;
 }
 
-.heading-medium {
-  font-size: 32px;
-  font-weight: 600;
-  line-height: 110%;
-  font-family: Poppins;
 
-}
 
 
 .content {
@@ -257,21 +240,7 @@ main {
   grid-template-columns: 30% 30% 40%;
 }
 
-.text-bold {
-  font-weight:700;
-  font-size: 18px;
-  font-family: DM Sans;
-  line-height: 140%;
-  letter-spacing: 0.2px;
-}
 
-.text-regular {
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 140%;
-  letter-spacing: 0.2px;
-  font-family: DM Sans;
-}
 
 .footer-detail {
   display: flex;
@@ -357,6 +326,15 @@ main {
   visibility: hidden;
 }
 
+.header-profile p {
+  display: none;
+}
+
+.header-profile a {
+  display: none;
+}
+
+
 .header-logo img {
   width: 152px;
 }
@@ -383,15 +361,7 @@ main {
 
 }
 
-.heading-bold {
-  font-size: 24px;
-}
 
-.text-medium {
-  font-size: 14px;
-  font-weight: 500;
-
-}
 
 .primary-button {
   font-size: 14px;
@@ -400,9 +370,6 @@ main {
 
 }
 
-.heading-medium {
-  font-size: 24px;
-}
 
 .content {
   gap: 24px;
@@ -460,14 +427,7 @@ main {
   gap:6px;
 }
 
-.text-bold {
-  font-size: 14px;
-}
 
-.text-regular {
-  font-size: 14px;
-
-}
 
 .footer-detail {
   gap: 8px;
@@ -534,7 +494,5 @@ main {
 .footer-social img {
   width: 35px;
 }
-
-
 
 }
