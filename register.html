@@ -3,10 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="./style/auth.css">
+    <title>VideoBelajar</title>
 </head>
-<body>
-    <p>Register</p>
-    
+<body class="body">
+    <header class="header">
+        <img src="./assets/videobelajar-footer.png" alt="logo">
+    </header>
+    <main class="wrapper">
+        <section class="content">
+            <form action="">
+                <h2 class="heading-semi-bold">Pendaftaran Akun</h2>
+                <p class="text-regular" style="text-align: center; color:333333AD;">Yuk, daftarkan akunmu sekarang juga!</p>
+                <label class="text-regular" for="">Nama Lengkap <span class="error-default">*</span></label>
+                <input class="input-text" type="text">
+                <label class="text-regular" for="">E-Mail <span class="error-default">*</span></label>
+                <input class="input-text" type="text">
+                <label class="text-regular" for="">Jenis Kelamin <span class="error-default">*</span></label>
+                <select class="select" name="" id="">
+                    <option value="Pria">Pria</option>
+                    <option value="Wanita">Wanita</option>
+                </select>
+                <label class="text-regular" for="">No. Hp <span class="error-default">*</span></label>
+                <div class="country-wrapper">
+                    <div class="country">
+                        <img src="./assets/id.png" alt="id">
+                        <select name="" id="">
+                            <option value="">+62</option>
+                        </select>
+                    </div>
+                    <input class="input-text" type="number">
+                </div>
+                <label class="text-regular" for="">Kata Sandi <span class="error-default">*</span></label>
+                <div class="password-wrapper">
+                    <input id="password" class="input-text" type="password">
+                    <img id="togglePassword" src="./assets/eye_off.png" alt="EyeLogo">
+                </div>
+                <label class="text-regular" for="">Konfirmasi Kata Sandi <span class="error-default">*</span></label>
+                <div class="password-wrapper">
+                    <input id="passwordConfirmation" class="input-text" type="password">
+                    <img id="togglePasswordConfirmation" src="./assets/eye_off.png" alt="">
+                </div>
+
+                <span class="text-medium" style="color:#333333AD; text-align: right;">Lupa Password?</span>
+                <button class="button">Daftar</button>
+                <button class="button">Masuk</button>
+                <div class="divider">
+                    <div class="divider-line"></div>
+                        <span class="text-regular" style="color: #333333AD; text-align: center;">atau</span>
+                    <div class="divider-line"></div>
+                </div>
+                <button class="button-google"><img src="./assets/google.png" alt="Google">Daftar dengan Google</button>
+            </form>
+        </section>
+    </main>
+    <script src="./javascript/main.js"></script>
 </body>
 </html>
