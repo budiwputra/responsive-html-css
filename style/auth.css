@@ -16,7 +16,7 @@
 }
 
 .header img {
-    width: 237px;
+    width: 204px;
 }
 
 .wrapper {
@@ -25,6 +25,12 @@
     justify-content: center;
     align-items: center;
     background-color:#fefcef ;
+    padding: 64px 425px;
+}
+.content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }
 
 .content form {
@@ -100,6 +106,12 @@
 .header img {
     width: 152px;
 }
+
+.wrapper {
+
+    padding: 28px 20px;
+}
+
 
 .content form {
     width: 100%;
